@@ -29,7 +29,7 @@ Once you have created your [Connected App](https://github.com/developerforce/For
 
 ## Am I using the Test Environment?
 
-Enterprise, Unlimited, and Performance Edition customers have access to the Salesforce Sandbox, which is a testing environment that offers a full or partial copy of your organization's live production data. When using the test environment you will interact with the test authorization endpoint, found at https://test.salesforce.com/services/oauth2/authorize.
+Enterprise, Unlimited, and Performance Edition customers have access to the Salesforce Sandbox, which is a testing environment that offers a full or partial copy of your organization's live production data. When using the test environment you will interact with the test authorization endpoint, found at https://test.salesforce.com/services/oauth2/authorize. If you are using one of these environments, then click the checkbox.
 
 It's likely, however, that you're using a [Developer Edition Environment](http://wiki.developerforce.com/page/Developer_Edition) which uses the following authorization endpoint: https://login.salesforce.com/services/oauth2/authorize.
 

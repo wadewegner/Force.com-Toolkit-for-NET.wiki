@@ -1,8 +1,8 @@
 The Force.com Toolkit for .NET provides an easy way for .NET developers to interact with the Force.com REST API using a native libraries. This toolkit is built using the [Async/Await pattern](http://msdn.microsoft.com/en-us/library/hh191443.aspx) for asynchronous development and .NET [portable class libraries](http://msdn.microsoft.com/en-us/library/gg597391.aspx), making it easy to target multiple Microsoft platforms, including .NET 4/4.5, Windows Phone8, Windows 8/8.1, and Silverlight 5.
 
-## NuGet Packages
+### NuGet Packages
 
-### Published Packages
+#### Published Packages
 
 You can try the library immmediately by installing this [NuGet package](http://www.nuget.org/packages/DeveloperForce.Force/).
 
@@ -10,7 +10,7 @@ You can try the library immmediately by installing this [NuGet package](http://w
 Install-Package DeveloperForce.Force
 ```
 
-### DevTest Packages
+#### DevTest Packages
 
 If you want to use the most recent DevTest NuGet packages you can grab the packages built during the CI build. All you need to do is setup Visual Studio to pull from the build servers NuGet feed:
 
@@ -21,11 +21,11 @@ If you want to use the most recent DevTest NuGet packages you can grab the packa
 
 Now you can choose to install the latest NuGet from this DevTest feed.
 
-## Samples
+### Samples
 
 The toolkit includes the following sample applications.
 
-### WebServerOAuthFlow
+#### WebServerOAuthFlow
 
 You can fine this sample here: https://github.com/developerforce/Force.com-Toolkit-for-NET/tree/master/samples/WebServerOAuthFlow
 
@@ -33,11 +33,11 @@ This sample shows how you can use the [Web Server OAuth Authentication Flow](htt
 
 You can see this demo live here: https://sfdcauth.cloudapp.net/
 
-## Operations
+### Operations
 
 Currently the following operations are supported.
 
-### Authentication
+#### Authentication
 
 To access the Force.com APIs you must have a valid Access Token. Currently there are two ways to generate an Access Token: the [Username-Password Authentication Flow](http://help.salesforce.com/HTViewHelpDoc?id=remoteaccess_oauth_username_password_flow.htm&language=en_US) and the [Web Server Authentication Flow](http://help.salesforce.com/apex/HTViewHelpDoc?id=remoteaccess_oauth_web_server_flow.htm&language=en_US)
 
@@ -51,7 +51,7 @@ var auth = new AuthenticationClient();
 await auth.UsernamePassword("YOURCONSUMERKEY", "YOURCONSUMERSECRET", "YOURUSERNAME", "YOURPASSWORD");
 ```
 
-#### Web-Server Authentication Flow
+##### Web-Server Authentication Flow
 
 The Web-Server Authentication Flow requires a few additional steps but has the advantage of allowing you to authenticate your users and let them interact with the Force.com using their own access token.
 
@@ -74,7 +74,7 @@ await auth.WebServer("YOURCONSUMERKEY", "YOURCONSUMERSECRET", "YOURCALLBACKURL",
 
 You can see a demonstration of this in the following sample application: https://github.com/developerforce/Force.com-Toolkit-for-NET/tree/master/samples/WebServerOAuthFlow
 
-#### Creating the ForceClient
+##### Creating the ForceClient
 
 After this completes successfully you will receive a valid Access Token and Instance URL. The Instance URL returned identifies the web service URL you'll use to call the Force.com REST APIs, passing in the Access Token. Additionally, the authentication client will return the API version number, which is used to construct a valid HTTP request.
 
@@ -88,7 +88,7 @@ var apiVersion = auth.ApiVersion;
 var client = new ForceClient(instanceUrl, accessToken, apiVersion);
 ```
 
-### Create
+#### Create
 
 You can create with the following code:
 
@@ -114,7 +114,7 @@ var account = new { Name = "New Name", Description = "New Description" };
 var id = await client.Create("Account", account);
 ```
 
-### Update
+#### Update
 
 You can update an object:
 
@@ -137,7 +137,7 @@ var id = await client.Create("Account", account);
 var success = await client.Delete("Account", id)
 ```
 
-### Query
+#### Query
 
 You can query for objects:
 

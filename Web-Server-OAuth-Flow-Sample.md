@@ -1,3 +1,5 @@
+The Web Server OAuth Flow is used by applications that are hosted on a secure server and protect the secrets of the Connected App, which is an application that integrates with the Force.com APIs. This sample application demonstrates how to use the Web Server OAuth Flow to retrieve an Access Token that you can use to call into the Force.com APIs.
+
 ## How do I create a Connected App?
 
 Follow these steps to create a **Connected App**:
@@ -26,3 +28,9 @@ Once you have created your [Connected App](https://github.com/developerforce/For
 - Once revealed you can copy the **Consumer Secret** that was generated for your **Connected App**.
 
 ## Am I using the Test Environment?
+
+Enterprise, Unlimited, and Performance Edition customers have access to the Salesforce Sandbox, which is a testing environment that offers a full or partial copy of your organization's live production data. When using the test environment you will interact with the test authorization endpoint, found at https://test.salesforce.com/services/oauth2/authorize.
+
+It's likely, however, that you're using a [Developer Edition Environment](http://wiki.developerforce.com/page/Developer_Edition) which uses the following authorization endpoint: https://login.salesforce.com/services/oauth2/authorize.
+
+For more information, see the article [Using a Developer or Sandbox Organization](http://www.salesforce.com/us/developer/docs/apexcode/Content/apex_intro_get_dev_account.htm).
